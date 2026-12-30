@@ -109,3 +109,8 @@ customer-facing prediction interface is planned after broader model testing.
 Keep raw LSEG data and credentials out of Git, including notebook outputs
 that contain them. Data use and redistribution are subject to the relevant
 agreements; see the [LSEG usage guidance](https://developers.lseg.com/en/api-catalog/lseg-data-platform/lseg-data-library-for-python/documentation).
+
+##IMPORTANT
+
+This version uses Level 1 quotes because the dataset I could access contained only the reported bid and ask prices and their sizes. I did not have access to historical data for deeper order-book levels. The models therefore use bid and ask order flow calculated from this single level.
+
